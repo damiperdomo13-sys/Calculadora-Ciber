@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora Ciber",
+  "description": "Calculadora bidireccional de tarifa por hora, monto y tiempo (HH:MM) diseñada para cibercafés y salas de videojuegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
